@@ -1,0 +1,1 @@
+var d1 = DateTime.Today.Add(TimeSpan.Parse("12:10"));
