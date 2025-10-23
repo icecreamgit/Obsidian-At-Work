@@ -41,6 +41,8 @@ Section "ServerLayout"
     Screen      "DummyScreen"
 EndSection
 
+Если там что-то есть, то удаляем и вставляем то, что указано выше.
+
 
 3. Проверяем, запущены ли сессии:
 						ps aux | grep X
@@ -56,3 +58,5 @@ EndSection
 
 5. Перезагружаем систему, если всё ок:
 					sudo systemctl restart gdm
+
+
